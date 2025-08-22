@@ -1,0 +1,21 @@
+Persons:
+  person1:
+    name: Ricky Pontings
+    age: 48
+    occupation: Cricketer
+    nationality: Australian
+  person2:
+    name: Sachin Tendulkar
+    age: 50
+    occupation: Cricketer
+    nationality: Indian
+
+Cities:
+  city1:
+    name: Sydney
+    country: Australia
+    population: 5312000
+  city2:
+    name: Mumbai
+    country: India
+    population: 20411000
